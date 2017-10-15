@@ -1,6 +1,7 @@
 **Pocketsphinx** is an open source lightweight speech recognition engine, specifically tuned for handheld and mobile devices. It supports command and control, small and large vocabulary speaker-independent continuous speech recognition.
   
 This repository is the ROS package for pocketsphinx which aims to provide ROS users with the same capabilities as offered by the original pocketsphinx.  
+More information about using this package can be found in this wiki and some additional information can also be found on the [Medium posts present here](https://medium.com/@PankajB96/)
   
 ## Resources  
   
